@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>奥星野 農家の宿 緑の洞｜八女市星野村の一棟貸し</title>
+<meta name="description" content="福岡県八女市星野村の山あいにある、一棟貸しの農家の宿「緑の洞」。部屋ではなく、農家を一棟まるごと使えます。無料駐車場5台、八女ICから車で約50分。ご予約や宿泊料金のお問い合わせは、お電話（080-1760-2558）でどうぞ。">
+<meta name="theme-color" content="#14251c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="奥星野 農家の宿 緑の洞｜八女市星野村の一棟貸し">
+<meta property="og:description" content="星野村の夜を、一棟まるごと。福岡県八女市星野村の山あいにある、一棟貸しの農家の宿です。ご予約はお電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2314251c'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23eef2ec' font-family='serif'%3E%E7%B7%91%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=Shippori+Mincho:wght@500;800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "奥星野 農家の宿 緑の洞",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "福岡県",
+    "addressLocality": "八女市",
+    "streetAddress": "星野村18751-1"
+  },
+  "telephone": "080-1760-2558"
+}
+</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root {
+  /* 色：杉の深緑／朝霧の白／山吹（電話ボタン専用） */
+  --cedar: #14251c;
+  --cedar-soft: #4a5b50;
+  --mist: #eef2ec;
+  --mist-soft: #b9c6bb;
+  --yamabuki: #ddb04a;
+  --line-on-light: rgba(20, 37, 28, .24);
+  --line-on-dark: rgba(238, 242, 236, .26);
+  /* フォント */
+  --serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --sans: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 文字の大きさ（スマホは約8割） */
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-m: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+  /* 余白と形 */
+  --pad: 20px;
+  --section: 96px;
+  --radius: 2px;
+  --bar: 56px;
+  --photo: saturate(.7) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root {
+    --fs-xl: 56px;
+    --fs-l: 40px;
+    --fs-m: 32px;
+    --fs-s: 24px;
+    --pad: 40px;
+    --section: 120px;
+  }
+}
+@media (min-width: 1024px) {
+  :root { --section: 160px; }
+}
+
+/* ---------- 土台 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--cedar);
+  color: var(--cedar);
+  font: 400 var(--fs-body)/1.8 var(--sans);
+  font-feature-settings: "palt";
+  letter-spacing: .04em;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+h2, h3 {
+  font-family: var(--serif);
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: .08em;
+}
+h2 { font-size: var(--fs-l); }
+h3 { font-size: var(--fs-s); }
+img { display: block; width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--yamabuki); outline-offset: 4px; }
+.light :focus-visible { outline-color: var(--cedar); }
+.nb { display: inline-block; }
+
+.container { width: 100%; max-width: 1180px; margin-inline: auto; padding-inline: var(--pad); }
+.section { padding-block: var(--section); }
+.light { background: var(--mist); color: var(--cedar); }
+.dark { background: var(--cedar); color: var(--mist); }
+.label {
+  display: block;
+  margin-bottom: 16px;
+  font: 500 var(--fs-note)/1.4 var(--serif);
+  letter-spacing: .16em;
+}
+.photo { overflow: hidden; background: #3c5243; }
+.photo img { height: 100%; object-fit: cover; filter: var(--photo); }
+
+/* ---------- 電話ボタン ---------- */
+.call-button {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 16px;
+  min-height: 64px;
+  padding: 8px 32px;
+  border-radius: var(--radius);
+  background: var(--yamabuki);
+  color: var(--cedar);
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: background-color .2s;
+}
+.call-button:hover { background: #e8c169; }
+.tel-link {
+  display: inline-block;
+  padding-block: 8px;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+  white-space: nowrap;
+}
+
+/* ---------- ヘッダー ---------- */
+.site-header {
+  position: absolute;
+  z-index: 3;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px var(--pad);
+  padding-top: max(16px, env(safe-area-inset-top));
+  color: var(--mist);
+}
+.logo { font: 800 20px/1.4 var(--serif); letter-spacing: .2em; }
+.header-call {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: 16px;
+  border: 1px solid rgba(238, 242, 236, .6);
+  border-radius: var(--radius);
+  font-size: 14px;
+  text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.header-call:hover { background: var(--mist); color: var(--cedar); }
+
+/* ---------- ファーストビュー ---------- */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  background: var(--cedar);
+  color: var(--mist);
+}
+.hero-photo { position: absolute; inset: 0 0 18%; background: #2c4234; }
+.hero-photo img { object-position: 14% 100%; transform-origin: 30% 80%; animation: approach 20s ease-out both; }
+@keyframes approach { to { transform: scale(1.08); } }
+.hero-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 -1px;
+  background:
+    linear-gradient(to top, var(--cedar) 0, rgba(20, 37, 28, .7) 14%, rgba(20, 37, 28, 0) 34%),
+    linear-gradient(to bottom, rgba(20, 37, 28, .72) 0, rgba(20, 37, 28, .46) 45%, rgba(20, 37, 28, 0) 72%);
+}
+.hero-title {
+  position: relative;
+  z-index: 1;
+  align-self: flex-end;
+  display: flex;
+  align-items: flex-start;
+  margin: 88px calc(var(--pad) - 4px) 24px 0;
+  writing-mode: vertical-rl;
+  flex-direction: column;
+  font-family: var(--serif);
+  text-shadow: 0 0 24px rgba(20, 37, 28, .5);
+}
+.hero-title h1 { display: flex; flex-direction: column; margin: 0; font-weight: 800; }
+.hero-kind { font-size: 16px; line-height: 1.6; letter-spacing: .28em; white-space: nowrap; }
+.hero-name {
+  font-size: clamp(64px, min(27vw, 15svh), 104px);
+  line-height: 1.12;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+.hero-catch {
+  margin: 8px 20px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.8;
+  letter-spacing: .16em;
+  white-space: nowrap;
+}
+.hero-foot {
+  position: relative;
+  z-index: 1;
+  padding: 0 var(--pad) max(32px, env(safe-area-inset-bottom));
+}
+.hero-sub { margin-bottom: 24px; }
+.hero-foot .call-button { width: 100%; }
+.hero-note { margin-top: 8px; font-size: var(--fs-note); line-height: 1.6; color: var(--mist-soft); }
+
+/* ---------- 選ばれる理由 ---------- */
+.reasons-head { margin-bottom: 64px; }
+.reason + .reason { margin-top: 80px; }
+.reason .photo { aspect-ratio: 3 / 2; margin-inline: calc(var(--pad) * -1); }
+.reason:nth-child(even) .photo { margin-inline: 40px calc(var(--pad) * -1); }
+.reason-text { padding-top: 24px; }
+.reason-number {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  font: 500 var(--fs-body)/1.4 var(--serif);
+}
+.reason-number::after { content: ""; flex: 1; height: 1px; background: var(--line-on-light); }
+.reason h3 { margin-bottom: 16px; }
+
+/* ---------- 宿の紹介 ---------- */
+.lodge { overflow: hidden; }
+.window-glyph {
+  margin: -24px 0 40px;
+  background: #6d8a5c url("https://images.unsplash.com/photo-1702480252250-65df40d4c04c?q=80&w=1200&auto=format&fit=crop") center / cover;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font: 800 min(90vw, 640px)/1.08 var(--serif);
+  letter-spacing: 0;
+  text-align: center;
+  filter: saturate(.85) brightness(1.3);
+  user-select: none;
+}
+.lodge-text p { margin-top: 24px; }
+.lodge-photos { margin-top: 80px; }
+.lodge-wide { aspect-ratio: 4 / 3; margin-inline: calc(var(--pad) * -1); }
+.lodge-side { display: flex; justify-content: space-between; margin-top: 24px; }
+.lodge-tall { width: 68%; aspect-ratio: 3 / 4; }
+.lodge-place {
+  writing-mode: vertical-rl;
+  font: 500 var(--fs-body)/1.6 var(--serif);
+  letter-spacing: .4em;
+  color: var(--mist-soft);
+}
+
+/* ---------- 宿泊案内・アクセスの一覧 ---------- */
+.facts { border-top: 1px solid currentColor; }
+.facts > div { display: flex; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--line-on-light); }
+.dark .facts { border-top-color: var(--line-on-dark); }
+.dark .facts > div { border-bottom-color: var(--line-on-dark); }
+.facts dt { flex: 0 0 88px; font-size: 14px; line-height: 32px; color: var(--cedar-soft); }
+.dark .facts dt { color: var(--mist-soft); }
+.facts dd { flex: 1; min-width: 0; }
+.facts strong { display: block; font: 800 var(--fs-s)/32px var(--serif); letter-spacing: .06em; }
+.facts dd > a.tel-link { margin-block: -6px; }
+.stay h2, .access h2, .faq h2 { margin-bottom: 40px; }
+.stay-grid > div + div { margin-top: 40px; }
+.stay .call-button { width: 100%; margin-top: 40px; }
+
+/* ---------- アクセス ---------- */
+.map { margin-top: 40px; background: #26392e; }
+.map iframe { display: block; width: 100%; height: 360px; border: 0; filter: saturate(.7); }
+.map-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: 16px; text-underline-offset: 6px; }
+
+/* ---------- よくある質問 ---------- */
+.faq-list { border-top: 1px solid var(--cedar); }
+.faq-item { border-bottom: 1px solid var(--line-on-light); }
+.faq-item h3 { font-size: 18px; line-height: 1.6; letter-spacing: .06em; }
+.faq-item button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  min-height: 80px;
+  padding: 16px 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.faq-mark { position: relative; flex: 0 0 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 16px;
+  height: 1px;
+  background: currentColor;
+  transition: transform .3s;
+}
+.faq-mark::after { transform: rotate(90deg); }
+[aria-expanded="true"] .faq-mark::after { transform: rotate(0); }
+.faq-answer p { padding-bottom: 24px; }
+.js .faq-answer { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s, visibility .3s; }
+.js .faq-answer.is-open { grid-template-rows: 1fr; visibility: visible; }
+.faq-answer > div { min-height: 0; overflow: hidden; }
+
+/* ---------- 最終の電話案内 ---------- */
+.closing { position: relative; padding-block: 120px; text-align: center; }
+.closing-photo { position: absolute; inset: 0; }
+.closing-photo::after { content: ""; position: absolute; inset: 0; background: rgba(20, 37, 28, .74); }
+.closing .container { position: relative; }
+.closing h2 { font-size: min(var(--fs-xl), 10.4vw); }
+.closing p { margin: 24px 0 40px; }
+.closing .call-button { flex-direction: column; width: 100%; max-width: 480px; min-height: 96px; }
+.closing-number { font: 800 var(--fs-m)/1.3 var(--serif); letter-spacing: .06em; }
+
+/* ---------- フッター ---------- */
+.site-footer { padding-block: 64px 40px; }
+.footer-name { margin-bottom: 16px; font: 800 var(--fs-s)/1.4 var(--serif); letter-spacing: .12em; }
+.footer-about { margin-top: 24px; font-size: 14px; }
+.footer-notes { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line-on-dark); font-size: var(--fs-note); color: var(--mist-soft); }
+
+/* ---------- スマホの固定バー ---------- */
+.call-bar {
+  position: fixed;
+  z-index: 10;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(var(--bar) + env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+  border-top: 1px solid var(--cedar);
+  background: var(--yamabuki);
+  color: var(--cedar);
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-decoration: none;
+  visibility: hidden;
+  transform: translateY(100%);
+  transition: transform .3s, visibility .3s;
+}
+.call-bar.is-visible { visibility: visible; transform: none; }
+.call-bar:focus-visible { outline-color: var(--cedar); outline-offset: -6px; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); }
+}
+
+/* ---------- フェードイン ---------- */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease var(--delay, 0s), transform .6s ease var(--delay, 0s); }
+.js .fade.is-in { opacity: 1; transform: none; }
+
+/* ---------- 768px以上 ---------- */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .logo { font-size: 24px; }
+  .hero-photo { inset-block-end: 12%; }
+  .hero-photo img { object-position: 30% 100%; }
+  .hero-photo::after {
+    background:
+      linear-gradient(to top, var(--cedar) 0, rgba(20, 37, 28, .5) 12%, rgba(20, 37, 28, 0) 32%),
+      linear-gradient(to bottom, rgba(20, 37, 28, .6) 0, rgba(20, 37, 28, 0) 30%),
+      linear-gradient(to left, rgba(20, 37, 28, .82) 0, rgba(20, 37, 28, .5) 38%, rgba(20, 37, 28, 0) 66%);
+  }
+  .hero-title { margin: 104px max(var(--pad), calc((100vw - 1100px) / 2)) 40px 0; }
+  .hero-kind { font-size: 20px; }
+  .hero-name { font-size: clamp(96px, min(16vw, 18svh), 184px); }
+  .hero-catch { margin: 8px 40px 0 0; font-size: clamp(28px, 4.6svh, 40px); }
+  .hero-foot {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    column-gap: 40px;
+    width: 100%;
+    max-width: 1180px;
+    margin-inline: auto;
+    padding-bottom: 40px;
+  }
+  .hero-sub { margin: 0; }
+  .hero-foot .call-button { width: auto; min-width: 280px; }
+  .hero-note { grid-column: 1 / -1; }
+
+  .reasons-head { margin-bottom: 96px; }
+  .reason { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; align-items: end; }
+  .reason + .reason { margin-top: 120px; }
+  .reason .photo { grid-column: 1 / 7; margin-inline: calc(var(--pad) * -1) 0; }
+  .reason-text { grid-column: 7 / 13; padding: 0; }
+  .reason:nth-child(even) .photo { grid-column: 7 / 13; margin-inline: 0 calc(var(--pad) * -1); }
+  .reason:nth-child(even) .reason-text { grid-column: 1 / 7; grid-row: 1; }
+
+  .lodge-intro { display: grid; grid-template-columns: 1.15fr 1fr; align-items: end; gap: 40px; }
+  .window-glyph { margin: -40px 0 0 -24px; font-size: min(50vw, 640px); }
+  .lodge-text { padding-bottom: 40px; }
+  .lodge-text h2 { font-size: var(--fs-m); }
+  .lodge-photos { display: grid; grid-template-columns: 7fr 4fr; align-items: end; gap: 24px; margin-top: 96px; }
+  .lodge-wide { margin-right: 0; }
+  .lodge-side { gap: 24px; margin: 0 0 -64px; }
+  .lodge-tall { flex: 1; width: auto; }
+  .lodge { padding-bottom: calc(var(--section) + 40px); }
+
+  .stay .call-button { width: auto; min-width: 336px; }
+  .facts dt { flex-basis: 120px; }
+  .map iframe { height: 400px; }
+  .closing { padding-block: 160px; }
+  .closing h2 { font-size: var(--fs-xl); }
+}
+@media (min-width: 1024px) {
+  .reason .photo { grid-column: 1 / 8; }
+  .reason-text { grid-column: 8 / 13; }
+  .reason:nth-child(even) .photo { grid-column: 6 / 13; }
+  .reason:nth-child(even) .reason-text { grid-column: 1 / 6; }
+  .lodge-text h2 { font-size: var(--fs-l); }
+  .stay-grid, .access-grid, .faq-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+  .access-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .stay-grid > div + div, .map { margin-top: 0; }
+}
+@media (min-width: 1200px) {
+  .reason-text { grid-column: 9 / 13; }
+  .reason:nth-child(even) .reason-text { grid-column: 1 / 5; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <p class="logo">緑の洞</p>
+  <a class="header-call" href="tel:08017602558">電話する</a>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="hero">
+    <div class="hero-photo photo">
+      <img src="https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop"
+        srcset="https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=1600&amp;auto=format&amp;fit=crop 1600w"
+        sizes="(max-width: 767px) 240vw, 100vw" width="1600" height="1200" loading="eager" fetchpriority="high"
+        alt="もやのかかる杉山を背に、大きな屋根の農家と柿色に色づく木が立つ山里の風景"
+        onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="hero-title">
+      <h1><span class="hero-kind">奥星野 農家の宿</span> <span class="hero-name">緑の洞</span></h1>
+      <p class="hero-catch">星野村の夜を、<br>一棟まるごと。</p>
+    </div>
+    <div class="hero-foot">
+      <p class="hero-sub"><span class="nb">福岡県八女市星野村、</span><span class="nb">山あいの農家の宿。</span><br><span class="nb">緑の洞は、一棟貸しでお泊まりいただけます。</span></p>
+      <a class="call-button" href="tel:08017602558">電話で予約・問い合わせる</a>
+      <p class="hero-note">写真はイメージです</p>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section light" aria-labelledby="reasons-title">
+    <div class="container">
+      <div class="reasons-head fade">
+        <span class="label" lang="en">REASON</span>
+        <h2 id="reasons-title"><span class="nb">一棟貸し。</span><span class="nb">山あい。</span><span class="nb">車でそのまま。</span></h2>
+      </div>
+      <div>
+        <article class="reason">
+          <figure class="photo fade">
+            <img src="https://images.unsplash.com/photo-1721048379943-22c108301bc1?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1721048379943-22c108301bc1?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1721048379943-22c108301bc1?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(max-width: 767px) 100vw, 640px" width="1200" height="800" loading="lazy"
+              alt="深い緑の木立に囲まれた、茅葺き屋根の農家"
+              onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1761052877503-c76a2801ed5b?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text fade" style="--delay:.1s">
+            <p class="reason-number">01</p>
+            <h3><span class="nb">部屋ではなく、</span><span class="nb">農家を一棟。</span></h3>
+            <p>緑の洞は、農家の宿の一棟貸しです。<br>ひと部屋ではなく、家をまるごと使えます。<br>一緒に来た人だけで、ひと晩を過ごせます。</p>
+          </div>
+        </article>
+        <article class="reason">
+          <figure class="photo fade">
+            <img src="https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(max-width: 767px) 100vw, 640px" width="1200" height="900" loading="lazy" style="object-position:50% 100%"
+              alt="緑の山にはさまれた谷に、農家と田畑が並ぶ集落"
+              onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text fade" style="--delay:.1s">
+            <p class="reason-number">02</p>
+            <h3><span class="nb">星野村の、</span><span class="nb">山あいに泊まる。</span></h3>
+            <p>所在地は、福岡県八女市星野村。<br>山と茶畑のある村で、夜を越します。<br>目が覚めたら、そこはもう山の朝です。</p>
+          </div>
+        </article>
+        <article class="reason">
+          <figure class="photo fade">
+            <img src="https://images.unsplash.com/photo-1774285321051-c3a0a069f260?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+              srcset="https://images.unsplash.com/photo-1774285321051-c3a0a069f260?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1774285321051-c3a0a069f260?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+              sizes="(max-width: 767px) 100vw, 640px" width="1200" height="900" loading="lazy" style="object-position:50% 30%"
+              alt="杉の大木をまわり込むように曲がる、森の中の山道"
+              onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+          <div class="reason-text fade" style="--delay:.1s">
+            <p class="reason-number">03</p>
+            <h3><span class="nb">車を5台、</span><span class="nb">無料で停められる。</span></h3>
+            <p>無料駐車場が5台分あります。<br>荷物を積んだまま、山あいまで来られます。<br>何台かに分かれての旅にも向いています。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section dark lodge" aria-labelledby="lodge-title">
+    <div class="container">
+      <div class="lodge-intro">
+        <div class="window-glyph fade" aria-hidden="true">洞</div>
+        <div class="lodge-text fade" style="--delay:.1s">
+          <span class="label" lang="en">LODGE</span>
+          <h2 id="lodge-title"><span class="nb">緑の奥に、</span><span class="nb">農家の宿がある。</span></h2>
+          <p>緑の洞は、星野村の山あいにある宿です。<br>畑仕事の村に建つ、農家の宿。<br>その一棟が、ひと晩の住まいになります。</p>
+        </div>
+      </div>
+      <div class="lodge-photos">
+        <figure class="lodge-wide photo fade">
+          <img src="https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+            srcset="https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=1200&amp;auto=format&amp;fit=crop 1200w"
+            sizes="(max-width: 767px) 100vw, 720px" width="1200" height="900" loading="lazy"
+            alt="杉木立のとなりで、丘いっぱいに畝が重なる茶畑"
+            onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1702480252250-65df40d4c04c?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        </figure>
+        <div class="lodge-side">
+          <p class="lodge-place" aria-hidden="true">福岡県八女市星野村</p>
+          <figure class="lodge-tall photo fade" style="--delay:.1s">
+            <img src="https://images.unsplash.com/photo-1698794593362-10982604e669?q=80&amp;w=800&amp;auto=format&amp;fit=crop"
+              width="800" height="1422" loading="lazy" style="object-position:50% 38%"
+              alt="山すその小川に小さな橋がかかり、瓦屋根の家が見える里の景色"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1774304233896-62d078d03673?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section light stay" aria-labelledby="stay-title">
+    <div class="container stay-grid">
+      <div class="fade">
+        <span class="label" lang="en">STAY</span>
+        <h2 id="stay-title"><span class="nb">一棟を借りる。</span><span class="nb">電話一本で決まる。</span></h2>
+        <p>泊まりたい日が浮かんだら、お電話ください。<br>宿泊料金も、あわせてお尋ねください。</p>
+      </div>
+      <div class="fade" style="--delay:.1s">
+        <dl class="facts">
+          <div><dt>貸し出し</dt><dd><strong>一棟貸し</strong>農家の宿をまるごと使えます。</dd></div>
+          <div><dt>駐車場</dt><dd><strong>無料・5台</strong>お車でそのままお越しください。</dd></div>
+          <div><dt>宿泊料金</dt><dd><strong>お問い合わせください</strong>お電話でご案内します。</dd></div>
+        </dl>
+        <a class="call-button" href="tel:08017602558">電話で予約・問い合わせる</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section dark access" aria-labelledby="access-title">
+    <div class="container access-grid">
+      <div class="fade">
+        <span class="label" lang="en">ACCESS</span>
+        <h2 id="access-title"><span class="nb">八女ICから約50分、</span><span class="nb">山の奥へ。</span></h2>
+        <dl class="facts">
+          <div><dt>所在地</dt><dd><span class="nb">福岡県八女市</span><span class="nb">星野村18751-1</span></dd></div>
+          <div><dt>お車</dt><dd>八女ICから車で約50分</dd></div>
+          <div><dt>電話番号</dt><dd><a class="tel-link" href="tel:08017602558">080-1760-2558</a></dd></div>
+        </dl>
+      </div>
+      <div class="fade" style="--delay:.1s">
+        <div class="map">
+          <iframe src="https://maps.google.com/maps?q=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%85%AB%E5%A5%B3%E5%B8%82%E6%98%9F%E9%87%8E%E6%9D%9118751-1&amp;output=embed" title="緑の洞の周辺地図（福岡県八女市星野村18751-1）" width="640" height="400" loading="lazy"></iframe>
+        </div>
+        <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%85%AB%E5%A5%B3%E5%B8%82%E6%98%9F%E9%87%8E%E6%9D%9118751-1" target="_blank" rel="noopener">Googleマップで道順を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section light faq" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div class="fade">
+        <span class="label" lang="en">QUESTION</span>
+        <h2 id="faq-title"><span class="nb">電話の前に、</span><span class="nb">気になる3つのこと。</span></h2>
+      </div>
+      <div class="faq-list fade" style="--delay:.1s">
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-1"><span>予約はどうすればよいですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><div><p>お電話で直接ご予約ください。窓口は <a class="tel-link" href="tel:08017602558">080-1760-2558</a> です。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-2"><span>駐車場はありますか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><div><p>はい、あります。無料の駐車場を5台分ご用意しています。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3><button type="button" aria-expanded="false" aria-controls="faq-3"><span>宿泊料金はいくらですか？</span><span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><div><p>お電話でお問い合わせください。このページには料金を載せていないためです。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終の電話案内 -->
+  <section class="closing dark" aria-labelledby="closing-title">
+    <div class="closing-photo photo">
+      <img src="https://images.unsplash.com/photo-1702480252250-65df40d4c04c?q=80&amp;w=1200&amp;auto=format&amp;fit=crop"
+        width="1200" height="800" loading="lazy"
+        alt="光を受けて、なだらかに波打つ茶畑の畝"
+        onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1562558742-ec7adb76fe11?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container fade">
+      <h2 id="closing-title"><span class="nb">星野村の夜を、</span><span class="nb">一棟まるごと。</span></h2>
+      <p>空いている日は、お電話でお尋ねください。</p>
+      <a class="call-button" href="tel:08017602558"><span>電話で予約・問い合わせる</span><span class="closing-number">080-1760-2558</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer dark">
+  <div class="container">
+    <p class="footer-name"><span class="nb">奥星野 農家の宿</span> <span class="nb">緑の洞</span></p>
+    <p>福岡県八女市星野村18751-1</p>
+    <p><a class="tel-link" href="tel:08017602558">080-1760-2558</a></p>
+    <p class="footer-about"><span class="nb">このサイトは奥星野 農家の宿 緑の洞の</span><span class="nb">紹介ページです。</span></p>
+    <div class="footer-notes">
+      <p>掲載写真はイメージです。実際の建物や風景とは異なります。</p>
+      <p>このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+    </div>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" id="call-bar" href="tel:08017602558">電話する</a>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll('.faq-item button').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    button.addEventListener('click', function () {
+      var open = button.getAttribute('aria-expanded') !== 'true';
+      button.setAttribute('aria-expanded', String(open));
+      answer.classList.toggle('is-open', open);
+    });
+  });
+
+  var fades = document.querySelectorAll('.fade');
+  var bar = document.getElementById('call-bar');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-in'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // スクロールに合わせたフェードイン
+  var fadeObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-in');
+      fadeObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fadeObserver.observe(el); });
+
+  // 固定バーはファーストビューを過ぎてから表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.getElementById('hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
